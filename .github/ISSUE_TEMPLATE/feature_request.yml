@@ -1,0 +1,16 @@
+name: Feature request
+description: Suggest an improvement or API enhancement
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: Problem or motivation
+      description: What problem does this solve or what capability is missing?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: API sketch, palette/config option, or upstream parity reference.

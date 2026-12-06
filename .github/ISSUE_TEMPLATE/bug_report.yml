@@ -1,0 +1,27 @@
+name: Bug report
+description: Report a parsing, layout, rendering, or SVG flattening bug
+labels: ["bug"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Describe the bug
+      description: Clear summary of what happened vs what you expected.
+    validations:
+      required: true
+  - type: textarea
+    id: diagram
+    attributes:
+      label: Minimal Mermaid input
+      render: mermaid
+      placeholder: |
+        flowchart LR
+          A --> B
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: JDK version, Kotlin/Gradle version, Pele Kotlin version, and RenderOptions (e.g. FLATTENED vs CSS_VARIABLES).
+      placeholder: JDK 17, Pele Kotlin 1.13.0, SvgOutputMode.FLATTENED
